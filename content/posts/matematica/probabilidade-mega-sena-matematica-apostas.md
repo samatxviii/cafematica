@@ -38,6 +38,8 @@ sources:
     url: https://www.caixa.gov.br/Downloads/loterias-manual-de-produtos/MANUAL_DE_PRODUTOS_v19.pdf
   - title: "CAIXA — Jogo Responsável: informações e prevenção"
     url: https://www.caixa.gov.br/jogo-responsavel/Paginas/default.aspx
+cover: /imagens/blog/capa-probabilidade-mega-sena-matematica-apostas.png
+coverAlt: "Grade de sessenta círculos com seis destacados, ilustrando análise combinatória."
 ---
 
 Imagine colocar **60 bolinhas numeradas de 01 a 60** em uma urna e retirar seis delas, sem devolver nenhuma. Se você tivesse escolhido antecipadamente seis números, qual seria a chance de acertar todos?
