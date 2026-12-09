@@ -38,6 +38,8 @@ sources:
     url: https://openstax.org/books/elementary-algebra-2e/pages/4-2-graph-linear-equations-in-two-variables
   - title: "Khan Academy — Introdução à função afim"
     url: https://pt.khanacademy.org/math/9-ano-mat-pr/xc330d75a48d4d1d9%3A3-trimestre/xc330d75a48d4d1d9%3Asemana-1-nocoes-de-funcoes-e-situacoes-problema-envolvendo-funcao-afim/a/introducao-a-funcao-afim
+cover: /imagens/blog/capa-funcao-e-fracao-entenda-como-se-relacionam.png
+coverAlt: "Gráfico cartesiano de uma função ao lado de uma representação visual de frações."
 ---
 
 **Fração e função parecem conteúdos separados quando os estudamos pela primeira vez.** Um fala de partes e divisões; o outro, de uma regra que relaciona entradas e saídas. Mas esses assuntos se encontram o tempo todo — nas receitas, nos preços, nos gráficos e em problemas do ENEM.

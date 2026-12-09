@@ -75,6 +75,8 @@ sources:
     url: https://www.imf.org/en/news/articles/2026/07/23/pr26257-brazil-imf-executive-board-concludes-2026-article-iv-consultation
   - title: CNC — Endividamento e inadimplência das famílias, setembro de 2026
     url: https://portaldocomercio.org.br/acoes-institucionais/cnc-inadimplencia-e-endividamento-das-familias-brasileiras-recuam-em-setembro/
+cover: /imagens/blog/capa-divida-publica-brasileira-historia-2026.png
+coverAlt: "Edifício institucional, moedas e gráfico ilustrativo de crescimento."
 ---
 O Brasil chegou a agosto de 2026 com uma dívida pública bruta de aproximadamente **R$ 11,1 trilhões**, equivalente a **82,9% do Produto Interno Bruto (PIB)**. Trata-se de um patamar elevado, especialmente quando combinado com juros altos.
 

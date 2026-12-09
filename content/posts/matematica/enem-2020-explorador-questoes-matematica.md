@@ -28,6 +28,8 @@ sources:
     url: https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_impresso_D2_CD7.pdf
   - title: "YouTube — Playlist de resoluções de Matemática do Cafemática"
     url: https://www.youtube.com/playlist?list=PLF6ZF9NW0WmpozXgc91XZArdgW_-EIj2X
+cover: /imagens/blog/capa-enem-2020-explorador-questoes-matematica.png
+coverAlt: "Folha de questões de prova com lápis e alternativas marcadas."
 ---
 
 Quantas vezes você já tentou encontrar a resolução de uma questão do ENEM e acabou perdendo mais tempo procurando o vídeo do que estudando a Matemática?

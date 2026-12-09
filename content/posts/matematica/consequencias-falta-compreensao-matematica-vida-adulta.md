@@ -44,6 +44,8 @@ sources:
     url: https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html
   - title: "OCDE — Pesquisa internacional de letramento financeiro de adultos 2023"
     url: https://www.oecd.org/en/publications/oecd-infe-2023-international-survey-of-adult-financial-literacy_56003a32-en.html
+cover: /imagens/blog/capa-consequencias-falta-compreensao-matematica-vida-adulta.png
+coverAlt: "Calculadora, contas e moedas representando matemática no cotidiano."
 ---
 
 **Por que precisamos aprender frações, porcentagens, funções e interpretação de gráficos se existem calculadoras, aplicativos e inteligência artificial?**

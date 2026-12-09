@@ -28,6 +28,8 @@ sources:
     url: "https://obsproject.com/kb/sources-guide"
   - title: "OBS Studio — Como funcionam os perfis"
     url: "https://obsproject.com/kb/profiles"
+cover: /imagens/blog/capa-obs-primeira-aula.png
+coverAlt: "Notebook com uma interface ilustrativa de gravação de videoaulas."
 ---
 
 A primeira aula gravada não precisa de uma abertura animada ou de muitas transições. O mais importante é que o estudante consiga ouvir sua explicação e ler o material. Uma estrutura simples também facilita corrigir problemas antes que eles comprometam uma gravação longa.

@@ -41,6 +41,8 @@ sources:
     url: https://www.bcb.gov.br/meubc/faqs/s/aprender-valor
   - title: "Governo Federal — Curso gratuito de elaboração de projetos com educação financeira"
     url: https://www.gov.br/pt-br/servicos/preparar-professores-para-elaborar-projeto-s-do-programa-aprender-valor
+cover: /imagens/blog/capa-educacao-financeira-ensino-fundamental-mininegocios.png
+coverAlt: "Pequena loja com toldo e moedas, representando um mininegócio escolar."
 ---
 
 Imagine entrar em uma sala de aula e encontrar uma pequena equipe discutindo quanto custa produzir um marcador de páginas. Em outra mesa, estudantes comparam duas embalagens: qual delas utiliza menos material sem deixar o produto frágil? Perto da porta, um grupo tenta descobrir quantas unidades precisaria vender para recuperar o dinheiro investido.
