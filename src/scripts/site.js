@@ -173,3 +173,12 @@ document.querySelectorAll('.prose pre').forEach(pre=>{
   pre.classList.add('code-example');
   pre.prepend(button);
 });
+
+ 
+// Measure only intentional clicks and successful calculations after analytics consent.
+const ecosystemEvents=new Set(['course_catalog_click','course_offer_click','lesson_interest_click','youtube_channel_click','youtube_video_click','tool_use']);
+function trackEcosystem(name){
+ if(ecosystemEvents.has(name)&&gaEnabled&&getPreferences().analytics&&window.__cafematicaGaStarted)window.gtag('event',name);
+}
+document.addEventListener('click',event=>{const link=event.target.closest?.('[data-eco-event]');if(link)trackEcosystem(link.dataset.ecoEvent);});
+document.addEventListener('cafematica:ecosystem',event=>trackEcosystem(event.detail));

@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import {getPosts} from '../lib/content.mjs';
+const posts=getPosts();
+const tools=[
+ {id:'porcentagem',title:'Calculadora de porcentagem',desc:'Descubra quanto representa uma porcentagem de um valor.',labels:['Porcentagem (%)','Valor total'],defaults:[10,200],slug:'porcentagem-cotidiano',example:'Exemplo: 10% de 200 = 20. Multiplique o valor pela porcentagem e divida por 100.'},
+ {id:'fracoes',title:'Simplificador de frações',desc:'Encontre a fração equivalente na forma irredutível.',labels:['Numerador','Denominador'],defaults:[12,18],slug:'fracoes-sem-decorar',example:'Exemplo: 12/18 = 2/3. Divida numerador e denominador pelo máximo divisor comum.'},
+ {id:'regra-de-tres',title:'Calculadora de regra de três simples direta',desc:'Se A corresponde a B, quanto corresponde a C?',labels:['A','B','C'],defaults:[2,10,6],slug:'porcentagem-cotidiano',example:'Exemplo: 2 cadernos custam R$ 10; 6 custam R$ 30. Calcule B × C ÷ A. Use somente para grandezas diretamente proporcionais.'}
+];
+---
+<Base title="Calculadoras matemáticas gratuitas: porcentagem, frações e regra de três" description="Calcule porcentagens, simplifique frações e resolva regra de três simples direta com exemplos e explicações gratuitas.">
+<div class="container eco-page"><header class="eco-page-head"><p class="eco-kicker">MATEMÁTICA NA PRÁTICA</p><h1>Ferramentas gratuitas</h1><p>Calcule, confira o raciocínio e aprenda. Não é necessário criar uma conta.</p><nav class="eco-chips" aria-label="Calculadoras">{tools.map(t=><a href={'#'+t.id}>{t.title.replace('Calculadora de ','')}</a>)}</nav></header>
+{tools.map(t=><section class="eco-study-card" id={t.id}><h2>{t.title}</h2><p>{t.desc}</p><form class="eco-calculator" data-eco-calculator={t.id}>{t.labels.map((label,i)=><label>{label}<input name={'v'+i} type="number" step={t.id==='fracoes'?'1':'any'} required value={t.defaults[i]}/></label>)}<button type="submit" class="eco-primary">Calcular</button><output aria-live="polite" class="eco-output">Informe os valores e calcule.</output></form><p>{t.example}</p>{posts.some(p=>p.slug===t.slug)&&<a class="eco-link" href={'/blog/'+t.slug+'/'}>Estude o assunto →</a>}</section>)}
+<div class="eco-study-card"><h2>Mais recursos</h2><a class="eco-link" href="/enem2026/">Explorar questões do ENEM 2026 →</a>{posts.some(p=>p.slug==='calculadora-decimo-terceiro')&&<a class="eco-link" href="/blog/calculadora-decimo-terceiro/">Calculadora de 13º salário →</a>}</div></div>
+<script>
+import {calculate} from '../lib/ecosystem.mjs';
+document.querySelectorAll<HTMLFormElement>('[data-eco-calculator]').forEach(form=>{
+ form.addEventListener('submit',event=>{
+  event.preventDefault();
+  const values=Array.from(form.querySelectorAll('input'),input=>input.valueAsNumber);
+  const output=form.querySelector('output');
+  if(!output)return;
+  try{output.textContent=calculate(form.dataset.ecoCalculator,values);document.dispatchEvent(new CustomEvent('cafematica:ecosystem',{detail:'tool_use'}));}
+  catch(error){output.textContent=error instanceof Error?error.message:'Revise os valores informados.';}
+ });
+});
+</script>
+</Base>
