@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import {getPosts} from '../lib/content.mjs';
+const posts=getPosts();
+const trails=[
+ {id:'matematica',title:'Matemática básica',description:'Comece pelos fundamentos e avance para equações e funções.',slugs:['fracoes-sem-decorar','porcentagem-cotidiano','equacao-primeiro-grau','funcao-primeiro-grau'],href:'/matematica/',label:'Todos os conteúdos de Matemática'},
+ {id:'enem',title:'ENEM',description:'Pratique a interpretação de enunciados e questões reais.',slugs:['matematica-enem-2026-interpretacao-estrategia','enem-2020-explorador-questoes-matematica'],href:'/enem2026/',label:'45 questões do ENEM 2026'},
+ {id:'concursos',title:'Matemática para concursos',description:'Reforce habilidades úteis em provas: frações, porcentagem e equações.',slugs:['fracoes-sem-decorar','porcentagem-cotidiano','equacao-primeiro-grau'],href:'/matematica/',label:'Explorar matemática'},
+ {id:'latex',title:'LaTeX',description:'Crie documentos, fórmulas e materiais didáticos.',slugs:['primeiro-documento-latex','formulas-latex','lista-exercicios-latex'],href:'/latex/',label:'Mais tutoriais de LaTeX'},
+ {id:'tecnologia',title:'Tecnologia',description:'Use ferramentas digitais para estudar e produzir.',slugs:['organizar-google-drive','obs-primeira-aula','geogebra-funcao'],href:'/tecnologia/',label:'Mais tutoriais de tecnologia'}
+];
+---
+<Base title="Trilhas de estudo: Matemática, ENEM, concursos e LaTeX" description="Escolha seu objetivo e encontre uma sequência de artigos gratuitos, questões e tutoriais para estudar com o Cafemática.">
+<div class="container eco-page"><header class="eco-page-head"><p class="eco-kicker">SEU PRÓXIMO PASSO</p><h1>Trilhas de estudo</h1><p>Escolha o que deseja aprender. Cada trilha reúne conteúdos existentes em uma sequência sugerida.</p><nav class="eco-chips" aria-label="Trilhas">{trails.map(t=><a href={'#'+t.id}>{t.title}</a>)}</nav></header>
+{trails.map(t=><section class="eco-study-card" id={t.id}><h2>{t.title}</h2><p>{t.description}</p><ol>{t.slugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean).map(p=><li><a href={'/blog/'+p.slug+'/'}>{p.title}</a><small>{p.minutes} min de leitura</small></li>)}</ol><a class="eco-link" href={t.href}>{t.label} →</a></section>)}
+<div class="eco-commercial"><div><h2>Pratique e avance</h2><p>Experimente as ferramentas gratuitas ou conheça as opções de aulas.</p></div><a class="eco-primary" href="/ferramentas/">Praticar agora →</a></div></div></Base>

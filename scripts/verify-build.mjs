@@ -9,7 +9,7 @@ const root=path.resolve('dist');
 // Links editoriais podem apontar temporariamente para artigos reagendados;
 // eles não podem impedir a retirada imediata desses artigos do deploy.
 const hiddenSlugs=new Set(listPostFiles('content/posts').map(file=>matter(fs.readFileSync(file,'utf8')).data).filter(p=>!isPostPublic(p)).map(p=>p.slug));
-const expected=['index.html','blog/index.html','sobre/index.html','contato/index.html','privacidade/index.html','cookies/index.html','termos/index.html','admin/index.html','404.html','robots.txt','sitemap-index.xml','feed.xml','CNAME'];
+const expected=['index.html','blog/index.html','estudar/index.html','cursos/index.html','ferramentas/index.html','sobre/index.html','contato/index.html','privacidade/index.html','cookies/index.html','termos/index.html','admin/index.html','404.html','robots.txt','sitemap-index.xml','feed.xml','CNAME'];
 const errors=[];for(const f of expected)if(!fs.existsSync(path.join(root,f)))errors.push(`Ausente: ${f}`);
 const walk=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(f=>f.isDirectory()?walk(path.join(dir,f.name)):[path.join(dir,f.name)]);
 const webPath=file=>'/'+path.relative(root,file).split(path.sep).join('/');

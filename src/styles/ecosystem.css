@@ -1,0 +1,59 @@
+/* Mobile-first ecosystem: readable typography, stable layout and large touch targets. */
+:root{--eco-ink:#35241c;--eco-muted:#665449;--eco-accent:#70432d;--eco-cream:#f5eee5;--eco-border:#d8cabe}
+.eco-home,.eco-page{color:var(--eco-ink)}
+.eco-hero{background:var(--eco-cream);padding:clamp(30px,5vw,76px) 0}
+.eco-hero-grid{display:grid;gap:24px}
+.eco-hero h1,.eco-page-head h1{font-size:clamp(36px,6vw,68px);line-height:1.07;letter-spacing:-.04em;margin:12px 0 16px;max-width:18ch}
+.eco-hero p,.eco-page-head p,.eco-study-card p,.eco-commercial p{font-size:16px;line-height:1.65;color:var(--eco-muted);max-width:65ch}
+.eco-kicker{font-family:'DM Sans',sans-serif;font-size:12px!important;font-weight:700;letter-spacing:.09em;color:var(--eco-accent)!important}
+.eco-hero-panel{background:#fffaf4;border:1px solid var(--eco-border);border-radius:16px;padding:24px;display:grid;gap:12px;align-content:center}
+.eco-hero-panel h2,.eco-commercial h2{font-size:clamp(25px,4vw,38px);line-height:1.2;margin:0}
+.eco-search{display:flex;gap:0;background:#fff;border:1px solid #9d8b7c;border-radius:12px;overflow:hidden;margin:24px 0 12px;max-width:640px}
+.eco-search input{flex:1;min-width:0;width:100%;padding:12px 14px;font:inherit;color:var(--eco-ink);border:0;background:#fff}
+.eco-search button{flex:0 0 52px;background:var(--eco-accent);color:#fff;border:0;display:grid;place-items:center;cursor:pointer;min-height:52px}
+.eco-slogan{font-size:14px!important}
+.eco-section{padding-block:28px}
+.eco-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.eco-heading h2,.eco-study-card h2{font-size:clamp(24px,3.5vw,34px);line-height:1.2;letter-spacing:-.025em;margin:0}
+.eco-heading a,.eco-link{font-size:15px;font-weight:700;color:var(--eco-accent);display:inline-flex;gap:6px;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+.eco-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.eco-grid-six{grid-template-columns:repeat(2,minmax(0,1fr))}
+.eco-tile{display:flex;align-items:center;gap:9px;min-width:0;min-height:80px;padding:12px;border:1px solid var(--eco-border);background:#fffaf4;border-radius:12px;color:var(--eco-ink);text-decoration:none}
+.eco-tile>span{font-size:22px;color:var(--eco-accent);font-weight:700;flex:0 0 auto}
+.eco-tile strong{font-size:14px;overflow-wrap:anywhere;flex:1}
+.eco-tile>svg{flex-shrink:0;color:var(--eco-accent)}
+.eco-tile:hover{border-color:var(--eco-accent);background:#f5eee5}
+.eco-band{background:var(--eco-cream)}
+.eco-commercial{background:#38251d;color:white;border-radius:16px;padding:clamp(20px,4vw,36px);display:grid;gap:16px;align-items:center}
+.eco-commercial p,.eco-commercial .eco-kicker{color:#f0ddcb!important}
+.eco-primary,.eco-secondary{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:12px 16px;min-height:48px;border:1px solid var(--eco-accent);border-radius:9px;font:600 15px/1.4 'DM Sans',sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.eco-primary{background:var(--eco-accent);color:#fff}
+.eco-primary:hover{background:#53301f;color:#fff}
+.eco-commercial .eco-primary{background:#f2d6ad;color:#38251d;border-color:#f2d6ad}
+.eco-secondary{color:var(--eco-accent);background:transparent}
+.eco-page{padding-block:36px 64px}
+.eco-page-head{margin-bottom:28px}
+.eco-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.eco-chips a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid var(--eco-border);border-radius:8px;color:var(--eco-accent);background:#fffaf4;font-size:14px;font-weight:600}
+.eco-study-card,.eco-article-next{border:1px solid var(--eco-border);border-radius:14px;background:#fffaf4;padding:clamp(18px,3vw,30px);margin-bottom:18px;min-width:0;scroll-margin-top:90px}
+.eco-study-card h2,.eco-article-next h2{margin-bottom:12px}
+.eco-study-card ol{padding-left:24px;margin:16px 0}
+.eco-study-card li{padding:8px 0;border-bottom:1px solid var(--eco-border)}
+.eco-study-card li a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--eco-accent)}
+.eco-study-card li small{display:block;color:var(--eco-muted)}
+.eco-study-card .eco-link{display:flex}
+.eco-note{color:var(--eco-muted);font-size:14px}
+.eco-calculator{display:grid;gap:12px;margin:20px 0}
+.eco-calculator label{display:grid;gap:6px;font-weight:600;min-width:0}
+.eco-calculator input{min-height:48px;min-width:0;width:100%;padding:10px 12px;border:1px solid #9d8b7c;border-radius:8px;background:white;font:inherit;color:var(--eco-ink)}
+.eco-output{display:block;padding:14px;background:var(--eco-cream);border-radius:8px;font-weight:700;overflow-wrap:anywhere}
+.eco-article-next{margin-top:28px}
+.eco-home :focus-visible,.eco-page :focus-visible,.eco-article-next :focus-visible,.site-header :focus-visible{outline:3px solid #28619a;outline-offset:3px}
+.eco-search input:focus-visible{outline-offset:-4px}
+.site-header .icon-button{min-width:44px;min-height:44px}
+.eco-home .atelier-play{padding-block:40px}
+.eco-home .atelier-kicker-mark,.eco-home .atelier-asterisk,.eco-home .atelier-ending-mark{display:inline;font-size:inherit}
+@media(min-width:600px){.eco-grid-six,.eco-grid-three{grid-template-columns:repeat(3,minmax(0,1fr))}.eco-grid-two{grid-template-columns:repeat(2,minmax(0,1fr))}.eco-commercial{grid-template-columns:1fr auto}.eco-calculator{grid-template-columns:repeat(3,minmax(0,1fr))}.eco-output{grid-column:1/-1}.eco-calculator button{align-self:end}}
+@media(min-width:900px){.eco-hero-grid{grid-template-columns:1.6fr 1fr;align-items:center}.eco-grid-six{grid-template-columns:repeat(6,minmax(0,1fr))}.eco-tile{flex-wrap:wrap}.eco-section{padding-block:40px}}
+@media(max-width:520px){.eco-home .post-grid{grid-template-columns:1fr;gap:24px}.eco-tile{padding:10px;gap:6px}.eco-tile>span{font-size:19px}.site-header .header-actions{gap:0}.eco-hero-panel{padding:18px}}
+@media(prefers-reduced-motion:reduce){.eco-home *,.eco-page *,.eco-article-next *{scroll-behavior:auto!important;transition:none!important}}
